@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.4.6](https://github.com/equinor/radix-cost-allocation/compare/v1.4.5..v1.4.6) - 2026-12-17
+
+### 🐛 Bug Fixes
+
+- *(chore)* Bump dependencies (#198) - ([1407119](https://github.com/equinor/radix-cost-allocation/commit/14071190b15a28d0803c6210e178392465fd2587)) by @nilsgstrabo in [#198](https://github.com/equinor/radix-cost-allocation/pull/198)
+
+
 ## [1.4.5](https://github.com/equinor/radix-cost-allocation/compare/v1.4.4..v1.4.5) - 2026-11-10
 
 ### 🐛 Bug Fixes
