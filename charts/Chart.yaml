@@ -7,5 +7,5 @@ version: 1.4.2 # x-patch-semver
 sources:
   - https://github.com/equinor/radix-cost-allocation
 maintainers:
-  - name: Omnia Radix Development Team
+  - name: Radix Development Team
     email: Radix@StatoilSRM.onmicrosoft.com
